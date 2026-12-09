@@ -1,0 +1,24 @@
+# This fork's Mac build (sync/DESIGN.md "Mac app"): the official config with
+# three changes — no Apple Developer ID (ad-hoc signed, not notarized; the
+# app tells you about new releases instead of installing them, see
+# electron/sync-config.cjs), the full-res icns instead of the Icon Composer
+# document (no Xcode actool needed), and releases from your own repo (the
+# app reads its feed from electron/sync-config.json "updateFeed"; the
+# publish block below only names where release files are uploaded).
+#
+#   npx electron-builder --config electron-builder.fork.yml --mac --arm64 --publish never
+extends: ./electron-builder.yml
+mac:
+  icon: build/icon.icns
+  identity: "-"
+  notarize: false
+  # Ad-hoc signatures have no team, so the hardened runtime's library
+  # validation would refuse Electron's own frameworks at launch. The
+  # runtime only matters for notarized Developer ID builds; the microphone
+  # still asks through the normal macOS prompt (NSMicrophoneUsageDescription).
+  hardenedRuntime: false
+publish:
+  - provider: github
+    owner: cgrkz
+    repo: learnharness-sync
+    releaseType: release

@@ -1,0 +1,16 @@
+{
+	// LearnHarness sync relay — deploy with `npm run deploy` (needs
+	// CLOUDFLARE_ACCOUNT_ID + CLOUDFLARE_API_TOKEN, or `wrangler login`).
+	"name": "learnharness-sync",
+	"main": "src/worker.ts",
+	"compatibility_date": "2026-11-01",
+	"compatibility_flags": ["nodejs_compat"],
+	"durable_objects": {
+		"bindings": [{ "name": "VAULT", "class_name": "VaultObject" }]
+	},
+	"migrations": [{ "tag": "v1", "new_sqlite_classes": ["VaultObject"] }],
+	// OWNER_EMAIL (the one Google account allowed) and GOOGLE_CLIENT_IDS
+	// (comma-separated OAuth client IDs) are Worker secrets, set with
+	// `wrangler secret put`, so this public config holds nothing personal.
+	"observability": { "enabled": true }
+}

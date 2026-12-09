@@ -1,0 +1,27 @@
+# Secrets and per-machine settings: never commit
+.env
+.env.*
+android/keystore/
+android/sync.properties
+android/local.properties
+upstream/electron/sync-config.json
+sync/relay/.dev.vars
+
+# Build outputs
+dist/
+*.log
+.DS_Store
+node_modules/
+android/build/
+android/app/build/
+android/.gradle/
+android/.kotlin/
+android/app/src/main/assets/server.zip
+android/app/src/main/assets/server.version
+android/app/src/main/jniLibs/
+build-node/node-v*/
+build-node/*.tar.xz
+build-musl/musl-*/
+build-musl/*.tar.gz*
+build-musl/libldmusl.so
+sync/relay/.wrangler/

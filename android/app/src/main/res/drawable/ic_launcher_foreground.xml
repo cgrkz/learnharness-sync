@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Generated from components/lh-mark.tsx by scripts/make-launcher-icon.py: the LearnHarness mark in the adaptive icon's 108dp canvas. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <path android:fillColor="#FF949494" android:pathData="M74.474,49.646C76.789,60.538 70.172,71.336 59.417,74.218C48.257,77.208 36.770,70.575 33.779,59.416C30.789,48.256 37.422,36.769 48.581,33.779C51.772,32.924 55.120,32.836 58.351,33.523L57.742,36.389C54.963,35.799 52.084,35.874 49.340,36.609C39.742,39.181 34.039,49.060 36.610,58.657C39.182,68.254 49.061,73.958 58.658,71.387C67.908,68.908 73.599,59.622 71.608,50.255L74.474,49.646Z" />
+    <path android:fillColor="#FFEDEDED" android:fillType="evenOdd" android:pathData="M67.597,28.500C74.166,28.500 79.500,33.833 79.500,40.403C79.500,46.972 74.166,52.305 67.597,52.305C61.028,52.305 55.694,46.972 55.694,40.403C55.694,33.833 61.028,28.500 67.597,28.500ZM67.597,31.400C62.628,31.400 58.594,35.434 58.594,40.403C58.594,45.371 62.628,49.405 67.597,49.405C72.566,49.405 76.600,45.371 76.600,40.403C76.600,35.434 72.566,31.400 67.597,31.400Z" />
+    <path android:fillColor="#FFEDEDED" android:pathData="M28.500,67.597A11.903,11.903 0 1,0 52.305,67.597A11.903,11.903 0 1,0 28.500,67.597Z" />
+</vector>

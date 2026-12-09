@@ -1,0 +1,11 @@
+#!/bin/bash
+# Host ar for macOS: gyp asks for GNU thin archives (crsT @list); Apple ld can't read them.
+# Build a regular static archive with Apple libtool instead (keeps duplicate basenames).
+flags="$1"; out="$2"; shift 2
+files=()
+for a in "$@"; do
+  if [[ "$a" == @* ]]; then files+=( $(cat "${a#@}") ); else files+=("$a"); fi
+done
+rm -f "$out"
+[ ${#files[@]} -eq 0 ] && exec /usr/bin/ar crs "$out"
+exec /usr/bin/libtool -static -no_warning_for_no_symbols -o "$out" "${files[@]}"

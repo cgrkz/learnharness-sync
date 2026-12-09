@@ -1,0 +1,14 @@
+{
+	"name": "learnharness-sync-relay",
+	"private": true,
+	"type": "module",
+	"description": "LearnHarness personal sync relay: a Cloudflare Worker with one SQLite Durable Object. Stores only end-to-end encrypted records.",
+	"scripts": {
+		"test": "node --test test/*.test.ts",
+		"dev": "wrangler dev --local",
+		"deploy": "wrangler deploy"
+	},
+	"devDependencies": {
+		"wrangler": "4.172.0"
+	}
+}

@@ -1,8 +1,7 @@
 # LearnHarness sync — design
 
 Personal sync of LearnHarness between your MacBook and your Android phone.
-Decided with you on 2026-12-09 (the /grill-me session). Setup steps you do
-yourself are in `SETUP.md`.
+Decided with you on 2026-12-09 (the /grill-me session). The owner's own setup notes stay out of this repository.
 
 ## Decisions
 

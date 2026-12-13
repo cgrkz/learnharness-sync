@@ -383,7 +383,8 @@ describe("the claude-code provider (native CLI authentication, no LearnHarness k
 			const ids = modelCatalog()
 				.models.filter((m) => m.provider === "claude-code")
 				.map((m) => m.id);
-			assert.deepEqual(ids, ["fable", "haiku", "opus", "sonnet"]);
+			assert.deepEqual(ids.filter((id) => !id.startsWith("claude-")), ["fable", "haiku", "opus", "sonnet"]);
+			assert.ok(["claude-opus-5-5", "claude-sonnet-5-5", "claude-haiku-5-5", "claude-fable-5-2"].every((id) => ids.includes(id)));
 		});
 	});
 
